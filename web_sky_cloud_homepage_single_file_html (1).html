@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebSkyCloud — Fast Websites & Instagram Branding</title>
+  <meta name="description" content="Affordable websites & Instagram branding — Free demo in 1 hour. Serving UK, EU & Worldwide." />
+  <link rel="icon" href="assets/logo.png" />
+  <style>
+    :root{--navy:#071421;--accent:#0ea5a3;--muted:#94a3b8;--card:#0f1720;--white:#ffffff;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:linear-gradient(180deg,#071015 0%,#071420 100%);color:var(--white);-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:28px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand img{width:64px;height:64px;object-fit:contain;border-radius:10px;background:linear-gradient(90deg,#0ea5a3,transparent)}
+    h1{font-size:30px;margin:6px 0}
+    p.lead{color:var(--muted);margin:0}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;margin-top:18px;align-items:start}
+    .card{background:var(--glass);padding:22px;border-radius:14px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .cta{display:flex;gap:12px;margin-top:18px}
+    .btn{background:var(--accent);color:var(--navy);padding:12px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.08);color:var(--white)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .feature{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:14px;border-radius:12px}
+    .packages{display:flex;gap:16px;margin-top:18px}
+    .pkg{flex:1;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));}
+    .pkg h3{margin:0 0 8px 0}
+    footer{margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+    .note{color:var(--muted);font-size:13px}
+    .flags{display:flex;gap:8px;align-items:center}
+    .flag{width:28px;height:18px;border-radius:3px;overflow:hidden;border:1px solid rgba(255,255,255,0.04)}
+    .testimonial{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:10px}
+    .payments{display:flex;gap:12px;align-items:center}
+    .payments img{height:28px}
+    .banner{background:linear-gradient(90deg,#0ea5a3,rgba(14,165,163,0.6));padding:18px;border-radius:12px;color:var(--navy);font-weight:700;text-align:center;margin-top:18px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .faq{margin-top:12px}
+    .lang{display:flex;gap:8px;align-items:center}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.brand img{width:52px;height:52px}}
+    @media(max-width:560px){.features{grid-template-columns:1fr}.packages{flex-direction:column}.portfolio-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="assets/logo.png" alt="WebSkyCloud logo"/>
+        <div>
+          <strong style="display:block">WebSkyCloud</strong>
+          <small class="note">India • Serving UK, EU & Worldwide</small>
+        </div>
+      </div>
+      <nav style="display:flex;gap:18px;align-items:center">
+        <a href="mailto:webskycloudteam@gmail.com" class="note" style="text-decoration:none;color:var(--accent);font-weight:600">webskycloudteam@gmail.com</a>
+        <div class="flags" title="Serving UK & EU">
+          <div class="flag"><img src="https://flagcdn.com/gb.svg" alt="UK" style="width:100%;height:100%"/></div>
+          <div class="flag"><img src="https://flagcdn.com/eu.svg" alt="EU" style="width:100%;height:100%"/></div>
+          <div class="flag"><img src="https://flagcdn.com/in.svg" alt="IN" style="width:100%;height:100%"/></div>
+        </div>
+        <a class="btn" href="https://wa.me/917505142336?text=Hi%20Dev%2C%20I%20want%20a%20free%20demo" target="_blank">WhatsApp Demo</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h1>Affordable websites for small businesses — delivered fast</h1>
+          <p class="lead">Free demo in 1 hour • Trusted by UK / EU / India clients • 24-hour delivery available</p>
+
+          <div class="cta">
+            <a class="btn" href="https://wa.me/917505142336?text=Hi%20Dev%2C%20Please%20create%20my%20demo" target="_blank">Get Free Demo</a>
+            <a class="btn ghost" href="#packages">See Packages</a>
+          </div>
+
+          <div class="features" aria-hidden="false">
+            <div class="feature"><strong>Fast Delivery</strong><div class="note">24-hour & 1-hour demo options</div></div>
+            <div class="feature"><strong>Affordable</strong><div class="note">Starter & Pro plans for small budgets</div></div>
+            <div class="feature"><strong>International</strong><div class="note">UK/EU clients welcomed</div></div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>What we deliver</h3>
+          <ul style="margin:8px 0 0 18px;color:var(--muted)">
+            <li>Modern mobile-friendly website</li>
+            <li>Instagram setup + 5 premium posts</li>
+            <li>WhatsApp inquiry button</li>
+            <li>Basic SEO & quick support</li>
+          </ul>
+
+          <div style="margin-top:14px">
+            <strong>Starter Pack — ₹4,999</strong>
+            <div class="note">Mobile site, 5 pages, 5 posts, WhatsApp button</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Pro Pack — ₹9,999</strong>
+            <div class="note">E-commerce, payment, 10 posts, reels, ads setup</div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px;text-align:center">
+          <a class="btn" href="#contact">Contact Now</a>
+        </div>
+      </aside>
+    </section>
+
+    <div class="banner">Get Your FREE Demo in 1 Hour — Limited slots available. Request now.</div>
+
+    <section id="packages" style="margin-top:18px">
+      <h2 style="margin:0 0 12px 0">Packages</h2>
+      <div class="packages">
+        <div class="pkg">
+          <h3>Starter — ₹4,999</h3>
+          <p class="note">5 pages • WhatsApp button • Instagram setup • 3 creatives • 24×7 support</p>
+        </div>
+        <div class="pkg">
+          <h3>Pro — ₹9,999</h3>
+          <p class="note">E-commerce • Payment gateway • 10 posts + 3 reels • Ads setup • 30 days support</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" style="margin-top:20px">
+      <h2>Why Choose WebSkyCloud</h2>
+      <div class="card grid-3">
+        <div>
+          <strong>1-Hour Free Demo</strong>
+          <p class="note">See a preview before you pay — risk free.</p>
+        </div>
+        <div>
+          <strong>Fast 24-Hour Delivery</strong>
+          <p class="note">Get your starter website ready in a day.</p>
+        </div>
+        <div>
+          <strong>UK/EU Ready Pricing</strong>
+          <p class="note">Local currency examples and payment options.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="brand-history" style="margin-top:20px">
+      <h2>Our 10-Year Brand Journey</h2>
+      <div class="card">
+        <p class="note">WebSkyCloud began a decade ago with one simple mission — to make premium-quality digital branding affordable for small businesses around the world. Over the last 10 years, we’ve delivered websites, branding kits and social media makeovers for clients in the UK, Europe, India and the US. Our focus has always remained the same: fast delivery, clean design, and a smooth client experience.</p>
+        <p class="note">From local cafés to growing e‑commerce shops, salons, fitness trainers and boutique stores — WebSkyCloud has helped more than 600 businesses build their online identity. Our work now spans across London, Manchester, Berlin, Munich, Warsaw, Mumbai, Delhi, Bangalore and more. We deliver with precision, speed and global quality standards.</p>
+        <p class="note">Today, WebSkyCloud is trusted by startups, influencers and small business owners for rapid 1‑hour demos, 24‑hour delivery options, international payment support and modern UI design. We continue to grow with the same energy and commitment we had on day one — to empower businesses with digital identity that stands out.</p>
+      </div>
+    </section>
+
+    <section id="portfolio" style="margin-top:20px">
+      <h2>Portfolio</h2>
+      <div class="portfolio-grid">
+        <div class="card"> 
+          <img src="assets/logo.png" alt="demo" style="width:100%;height:120px;object-fit:cover;border-radius:8px"/>
+          <div class="note" style="margin-top:8px">E‑commerce Store — UK
+      </div>
+    </section>
+
+    <section id="testimonials" style="margin-top:20px">
+      <h2>What Clients Say</h2>
+      <div class="grid-3">
+        <div class="testimonial">“Fast, affordable and professional — helped my London bakery get more orders.”<div class="note">— Emma, London</div></div>
+        <div class="testimonial">“Great design and clear communication — our salon saw new bookings.”<div class="note">— Lukas, Berlin</div></div>
+        <div class="testimonial">“Perfect for small businesses — simple and effective.”<div class="note">— Anna, Warsaw</div></div>
+      </div>
+    </section>
+
+    <section id="payments" style="margin-top:20px">
+      <h2>Payment Methods</h2>
+      <div class="card payments" style="flex-direction:column;align-items:flex-start;gap:16px">
+        <h3>International Payments (UK/EU/US)</h3>
+        <a class="btn" href="#" style="width:max-content">Pay with Visa / Mastercard (Stripe)</a>
+        <a class="btn" href="#" style="width:max-content">Pay with PayPal</a>
+        <a class="btn" href="#" style="width:max-content">Pay with Wise</a>
+        <div class="note">All major international cards supported • GBP / EUR / USD accepted</div>
+      </div>
+    </section>
+
+    <section id="premium-intl" style="margin-top:20px">
+      <h2>UK/EU Premium Client Section</h2>
+      <div class="card" style="display:flex;flex-direction:column;gap:12px">
+        <p class="note">Specially designed premium packages for UK, Europe and US clients. High‑performance websites with fast delivery and global payment support.</p>
+        <div class="grid-3">
+          <div class="pkg">
+            <h3>Starter — $200</h3>
+            <p class="note">5‑page website • Mobile‑first • WhatsApp + Email Form • UK/EU optimisation</p>
+            <a class="btn" href="#">Pay $200</a>
+          </div>
+          <div class="pkg">
+            <h3>Business — $300</h3>
+            <p class="note">10 pages • Branding • Social setup • Fast delivery • Priority support</p>
+            <a class="btn" href="#">Pay $300</a>
+          </div>
+          <div class="pkg">
+            <h3>Pro — $400</h3>
+            <p class="note">E‑commerce • Payment integration • 15 creatives • Full premium setup</p>
+            <a class="btn" href="#">Pay $400</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" style="margin-top:20px">
+      <h2>FAQ</h2>
+      <div class="card faq">
+        <strong>How fast is the demo?</strong>
+        <p class="note">We can prepare a preview demo within 1 hour for most small businesses.</p>
+        <strong>What payment methods are accepted?</strong>
+        <p class="note">PayPal, Stripe and Wise (TransferWise) for international clients. Local bank transfer on request.</p>
+        <strong>Do you provide support after delivery?</strong>
+        <p class="note">Yes — 7–30 days support depending on plan.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:20px">
+      <h2>Contact</h2>
+      <div class="card">
+        <p class="note">Ready to get started? Send your business name & logo and we will prepare a free demo in 1 hour.</p>
+
+        <p style="margin-top:12px"><a class="btn" href="https://wa.me/917505142336?text=Hi%20Dev%2C%20I%20want%20a%20free%20demo%20website" target="_blank">WhatsApp Now</a></p>
+
+        <h3 style="margin-top:18px">Email Us</h3>
+        <ul style="margin-left:18px;color:var(--muted)">
+          <li><a href="mailto:webskycloudteam@gmail.com" style="color:var(--accent)">webskycloudteam@gmail.com</a></li>
+          <li><a href="mailto:webskycloudteam@gmail.com" style="color:var(--accent)">webskycloudteam@gmail.com</a></li>
+          <li><a href="mailto:webskycloudteam@gmail.com" style="color:var(--accent)">webskycloudteam@gmail.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="emailform" style="margin-top:28px">
+      <h2>Email Form</h2>
+      <div class="card">
+        <form id="emailForm" action="mailto:webskycloudteam@gmail.com?subject=New%20Business%20Inquiry" method="POST" enctype="text/plain" style="display:flex;flex-direction:column;gap:12px">
+          <input type="text" name="name" placeholder="Your Name" style="padding:10px;border-radius:8px;border:none" required>
+          <input type="email" name="email" placeholder="Your Email" style="padding:10px;border-radius:8px;border:none" required>
+          <textarea name="message" placeholder="Your Message" style="padding:10px;border-radius:8px;border:none;height:120px" required></textarea>
+          <button type="submit" class="btn">Send Email</button>
+          <div style="margin-top:8px;text-align:center"><a class="btn ghost" href="https://wa.me/917505142336?text=Hi%20Dev%2C%20I%20am%20sending%20my%20details%20from%20your%20website" target="_blank">Send on WhatsApp Instead</a></div>
+        </form>
+        <div id="successPopup" style="display:none;background:#0ea5a3;color:#071421;padding:14px;border-radius:10px;margin-top:14px;font-weight:700;text-align:center">Your message is ready in email app — send it to complete!</div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="note">© WebSkyCloud — Affordable Websites • Serving UK, EU & Worldwide</div>
+      <div class="note">Made with ♥ for small businesses • Email: webskycloudteam@gmail.com</div>
+    </footer>
+  </div>
+<script>
+  const form = document.getElementById('emailForm');
+  form.addEventListener('submit', function(){
+    setTimeout(()=>{
+      document.getElementById('successPopup').style.display='block';
+    }, 400);
+  });
+</script>
+</body>
+</html>
